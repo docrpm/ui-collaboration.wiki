@@ -1,6 +1,6 @@
 Welcome to the ui-collaboration wiki!
 
-# Overview
+# Project Overview
 Lorem ipsum dolor sit amen project overview, with a high-level description of the purpose, benefit provided, along with whatever other detail is relevant.
 
 # Functional Description
