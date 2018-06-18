@@ -1,0 +1,14 @@
+Welcome to the ui-collaboration wiki!
+
+# Overview
+Lorem ipsum dolor sit amen project overview, with a high-level description of the purpose, benefit provided, along with whatever other detail is relevant.
+
+# Functional Description
+Breakdown of screens with information about functional behavior by screen:
+* Home
+* Products
+* Solutions
+* Services
+* Support
+* Search results
+* Registration
