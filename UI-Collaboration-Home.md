@@ -5,7 +5,7 @@ Lorem ipsum dolor sit amen project overview, with a high-level description of th
 
 # Functional Description
 Breakdown of screens with information about functional behavior by screen:
-* Home
+* [Home](https://github.com/docrpm/ui-collaboration/wiki/Screen:-Home-page)
 * Products
 * Solutions
 * Services
